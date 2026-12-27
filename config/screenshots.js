@@ -18,8 +18,6 @@ exports.screenshots = {
     "/projects/athlife-mobile/screenshots/Screenshot_20241207_160123-7inch.png"
   ],
   "exodus-gym": [
-    "/projects/exodus-gym/screenshots/SCR-20250916-elg.png",
-    "/projects/exodus-gym/screenshots/SCR-20250916-ely.png",
     "/projects/exodus-gym/screenshots/SCR-20250916-en1.png"
   ],
   "gema": [
@@ -86,8 +84,6 @@ exports.screenshots = {
     "/projects/single-ticketing-system/screenshots/Screenshot_20250923_103756_green-light.jpg"
   ],
   "tgn": [
-    "/projects/tgn/screenshots/SCR-20250916-hc2.png",
-    "/projects/tgn/screenshots/SCR-20250916-hcb.png",
     "/projects/tgn/screenshots/SCR-20250916-hcw.png",
     "/projects/tgn/screenshots/SCR-20250916-hd2.png",
     "/projects/tgn/screenshots/SCR-20250916-hds.png"
